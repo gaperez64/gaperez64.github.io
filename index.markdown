@@ -12,7 +12,7 @@ My interests include
 * Automata Theory
 * Logic in Computer Science
 * Trustworthy AI (I am a member of the [Ellis society](https://ellis.eu/))
-* Theory of Quantum Computation
+* Quantum Computing
 
 See [my DBLP entry](https://dblp.org/pid/135/6266.html) for a list of publications.
 
