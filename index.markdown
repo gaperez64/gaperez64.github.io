@@ -44,6 +44,7 @@ part of the [AnSyMo research
 group](https://www.uantwerpen.be/en/research-groups/ansymo/). 
 
 ### Current members
+* Xhejms Galanxhi (2026-)
 * Kévin Dubrulle, co-sup'd with Prof. V. Bruyère (2025-)
 * Vanessa Flügel, co-sup'd with Prof. M. Blondin (2025-)
 * [Dr. Marnix Suilen](https://www.marnixsuilen.nl/) (2024-)
@@ -53,14 +54,6 @@ group](https://www.uantwerpen.be/en/research-groups/ansymo/).
 If you are interested in joining the team as a post-doctoral researcher, do
 contact me. I am particularly keen on supporting [FWO postdoc
 fellowship](https://www.fwo.be/en/support-programmes/all-calls/postdoctoral-researchers/junior-postdoctoral-fellowship/) or [MSCA postdoc fellowship](https://www.uantwerpen.be/en/research/policy/funding/horizon-europe/pillar1/msca/marie-curie/) proposals.
-
-Current vacancies:
-In the context of a project with [Alfons Laarman](https://alfons.laarman.com/)
-in Leiden, NL, and [Floris Geerts](https://fgeerts.github.io/) on classical
-automated reasoning for quantum systems, I am currently
-looking for:
-* Up to 2 postdoctoral researchers and
-* 1 PhD student.
 
 ### PhD alumni
 * Dr. Ramesh Krishnamurthy
