@@ -9,10 +9,10 @@ Antwerp](https://www.uantwerpen.be/en/staff/guillermoalberto-perez/).
 
 ## Research
 My interests include
+* Automata Theory
 * Logic in Computer Science
-* Automata Theory,
-* Formal Verification, and
-* Trustworthy AI (I am a member of the [Ellis society](https://ellis.eu/)).
+* Trustworthy AI (I am a member of the [Ellis society](https://ellis.eu/))
+* Quantum Computing
 
 See [my DBLP entry](https://dblp.org/pid/135/6266.html) for a list of publications.
 
@@ -74,3 +74,7 @@ I am part of the organizational team for the [Reactive Synthesis Competition
 SYNTCOMP](http://www.syntcomp.org/) for which I have developed the tools
 [AbsSynthe](https://github.com/gaperez64/AbsSynthe)
 and [Acacia-Bonsai](https://github.com/gaperez64/acacia-bonsai).
+
+I also have a [quantum-circuit exact
+simulator](https://github.com/gaperez64/dlx4sop) that [seems to be somewhat
+competitive](https://qccq-cgd.pages.dev/#/leaderboard)!
