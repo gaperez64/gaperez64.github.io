@@ -45,6 +45,7 @@ group](https://www.uantwerpen.be/en/research-groups/ansymo/).
 
 ### Current members
 * Xhejms Galanxhi (2026-)
+* Vincent Katter, co-sup'd with Prof. J. Steckel (2026-)
 * Kévin Dubrulle, co-sup'd with Prof. V. Bruyère (2025-)
 * Vanessa Flügel, co-sup'd with Prof. M. Blondin (2025-)
 * [Dr. Marnix Suilen](https://www.marnixsuilen.nl/) (2024-)
