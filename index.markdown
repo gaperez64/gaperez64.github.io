@@ -39,9 +39,7 @@ trustworthy AI, has been featured in the media too:
   were featured in an article of [NewScientist](https://www.newscientist.com/)
 
 ## Automated Reasoning in Antwerp (ARA)
-I am the head of the ARA lab, a
-part of the [AnSyMo research
-group](https://www.uantwerpen.be/en/research-groups/ansymo/). 
+I am the head of the ARA lab.
 
 ### Current members
 * Xhejms Galanxhi (2026-)
