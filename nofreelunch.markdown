@@ -8,12 +8,17 @@ permalink: /nofreelunch/
 ---
 
 The TCS Seminar is meant to expose master's students from the University of
-Antwerp to theoretical topics in computer science. For the *academic year
-2025-2026,* the seminar will take place on Wednesdays at **13:45 in
-M.G.006 (Middelheim campus)**.  The preliminary agenda is as follows.
-{% comment %}
-* 26/02/2025 - Bart Bogaerts: [Combinatorial Solving with Provably Correct Results]({% post_url 2025-02-26-talk-bbogaerts %})
-{% endcomment %}
+Antwerp to theoretical topics in computer science.
+
+## 2026–2027
+
+* 10/02/2027 - Sanjana Dey: [Rank Aggregation and the Kendall Tau Distance]({% post_url 2027-02-10-talk-sanjana %}) *(tentative title)*
+* 10/03/2027 - Robert Brijder: [Query Languages for Large Graph Analytics]({% post_url 2027-03-10-talk-robert %}) *(tentative title)*
+
+## 2025–2026
+
+Talks took place on Wednesdays at **13:45 in M.G.006 (Middelheim campus)**.
+
 * 18/02/2026 - Senne Berden: [Prediction + Optimisation]({% post_url
   2026-02-18-talk-senne %})
 * 25/02/2026 - Noah Daniëls: [Bayesian Recommendation]({% post_url
