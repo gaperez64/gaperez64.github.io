@@ -11,7 +11,7 @@ The TCS Seminar is meant to expose master's students from the University of
 Antwerp to theoretical topics in computer science.
 
 For the *academic year
-2025-2026,* the seminar will take place on Wednesdays at **13:45 in
+2026-2027,* the seminar will take place on Wednesdays at **13:45 in
 M.G.006 (Middelheim campus)**.  The preliminary agenda is as follows.
 
 * 10/02/2027 - Sanjana Dey: [Rank Aggregation and the Kendall Tau Distance]({% post_url 2027-02-10-talk-sanjana %}) *(tentative title)*
